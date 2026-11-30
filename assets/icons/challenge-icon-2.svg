@@ -1,0 +1,39 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="77" height="77" viewBox="0 0 77 77" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Challenge icon badge" filter="url(#filter0_i_0_8)">
+<rect width="77" height="77" rx="38.5" fill="url(#paint0_linear_0_8)"/>
+<rect x="1" y="1" width="75" height="75" rx="37.5" stroke="#C1EEF5" stroke-width="2"/>
+<g id="Impact icon" filter="url(#filter1_d_0_8)">
+<path d="M17.5 17.5H17.5009V17.5009L17.5 17.5ZM59.4991 59.4991H59.5V59.5L59.4991 59.4991ZM20.125 55.125V41.125H28V55.125H20.125ZM34.125 55.125V32.375H42V55.125H34.125ZM48.125 55.125V21.875H56V55.125H48.125Z" fill-rule="evenodd" clip-rule="evenodd" fill="url(#paint1_linear_0_8)"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_i_0_8" x="0" y="0" width="77" height="79" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="2"/>
+<feGaussianBlur stdDeviation="2.5"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.443137 0 0 0 0 0.819608 0 0 0 0 0.913725 0 0 0 0.2 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_0_8"/>
+</filter>
+<filter id="filter1_d_0_8" x="17.5" y="17.5" width="46" height="46" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="2" dy="2"/>
+<feGaussianBlur stdDeviation="1"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0.670588 0 0 0 0 0.784314 0 0 0 0.164706 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_8"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_8" result="shape"/>
+</filter>
+<linearGradient id="paint0_linear_0_8" x1="0" y1="0" x2="0" y2="77" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E7FFFF"/>
+<stop offset="1" stop-color="#D1F4F5"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_8" x1="17.5" y1="17.5" x2="17.5" y2="59.5" gradientUnits="userSpaceOnUse">
+<stop stop-color="#5DE8D9"/>
+<stop offset="1" stop-color="#009FBC"/>
+</linearGradient>
+</defs>
+</svg>

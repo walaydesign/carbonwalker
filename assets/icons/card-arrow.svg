@@ -1,0 +1,7 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Card arrow button">
+<rect x="0.75" y="0.75" width="46.5" height="46.5" rx="23.25" fill="#F2FCFF"/>
+<rect x="0.75" y="0.75" width="46.5" height="46.5" rx="23.25" stroke="#D6F1FA" stroke-width="1.5"/>
+<path id="Chevron" d="M17.5 13L30.5 24L17.5 35" stroke-width="3.5" stroke="#09B9DB"/>
+</g>
+</svg>
