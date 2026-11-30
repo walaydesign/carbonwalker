@@ -372,7 +372,7 @@ main {overflow: hidden; position: relative;}
 =========================== */
 .whatwedo-wrap { height: 630px; }
 
-.whatwedo-left { left: 0; top: 0; width: 51%; height: 100%; }
+.whatwedo-left { left: 0; top: 0; width: 40%; height: 100%; display: flex; flex-direction: column; justify-content: space-between; }
 
 /* .whatwedo-headline {
   font-family: 'Noto Sans TC', sans-serif;
